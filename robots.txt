@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zeussheen.github.io/video-agent-bridge/sitemap.xml
